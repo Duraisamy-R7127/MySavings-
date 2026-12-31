@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #101522;
+    --bg-surface: #171F2E;
+    --bg-elevated: #202B3B;
+    --accent-blue: #5278F5;
+    --accent-violet: #9270E8;
+    --accent-teal: #35B8A0;
+    --accent-gold: #E7B65C;
+    --accent-coral: #F07878;
+    --accent-cyan: #64C9E8;
+    --text-primary: #F5F7FB;
+    --text-secondary: #A6B0C0;
+    --text-muted: #778397;
+    font-family: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #101522;
+    color: #F5F7FB;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+.font-heading {
+  font-family: 'Manrope', 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+.font-num {
+  font-family: 'Manrope', 'Inter', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sophisticated banking surface cards */
+.fintech-card {
+  background-color: #171F2E;
+  border: 1px solid rgba(245, 247, 251, 0.08);
+  box-shadow: 0 4px 20px -4px rgba(0, 0, 0, 0.35);
+}
+
+.fintech-card-elevated {
+  background-color: #202B3B;
+  border: 1px solid rgba(245, 247, 251, 0.1);
+  box-shadow: 0 8px 28px -6px rgba(0, 0, 0, 0.45);
+}
+
+.fintech-input {
+  background-color: #101522;
+  border: 1px solid rgba(245, 247, 251, 0.12);
+  color: #F5F7FB;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.fintech-input:focus {
+  outline: none;
+  border-color: #5278F5;
+  box-shadow: 0 0 0 3px rgba(82, 120, 245, 0.18);
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101522;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A3649;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3A4A63;
+}
+
+/* Refined skeleton shimmer */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    #171F2E 25%,
+    #202B3B 50%,
+    #171F2E 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+}
